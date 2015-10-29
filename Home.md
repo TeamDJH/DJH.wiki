@@ -62,17 +62,17 @@ Set your remotes:
 `# origin  https://github.com/YOUR_USERNAME/DJH.git (fetch)`  
 `# origin  https://github.com/YOUR_USERNAME/DJH.git (push)`  
 
-Type git remote add upstream and then paste https://github.com/SirJackovich/DJH.git and press Enter. It will look like this:
+Type git remote add upstream and then paste https://github.com/TeamDJH/DJH.git and press Enter. It will look like this:
 
-`git remote add upstream https://github.com/SirJackovich/DJH.git`  
+`git remote add upstream https://github.com/TeamDJH/DJH.git`  
 
 To verify the new upstream repository you've specified for your fork, type git remote -v again. You should see the URL for your fork as origin, and the URL for the original repository as upstream.
 
 `git remote -v`  
 `# origin    https://github.com/YOUR_USERNAME/DJH.git (fetch)`  
 `# origin    https://github.com/YOUR_USERNAME/DJH.git (push)`  
-`# upstream  https://github.com/SirJackovich/DJH.git (fetch)`  
-`# upstream  https://github.com/SirJackovich/DJH.git (push)`  
+`# upstream  https://github.com/TeamDJH/DJH.git (fetch)`  
+`# upstream  https://github.com/TeamDJH/DJH.git (push)`  
 
 **Making Changes:**
 
