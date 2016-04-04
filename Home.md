@@ -98,7 +98,7 @@ Pull the changes:
 `git fetch upstream`  
 
 Merge the changes:  
-`git rebase upstream/master`  
+`git merge upstream/master`  
 
 Push changes to your fork:  
 `git push origin master`  
